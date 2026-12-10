@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260">
+<style>
+  .d{font-family:'Display','Segoe UI',system-ui,sans-serif}
+  .b{font-family:'Body','Segoe UI',system-ui,sans-serif}
+  .m{font-family:'JetBrains Mono',Consolas,monospace}
+      @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+      @keyframes blink{50%{opacity:0}}
+      .r{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+      .cur{animation:blink 1s steps(1) infinite}
+      @media (prefers-reduced-motion:reduce){.r{animation:none;opacity:1}.cur{animation:none}}
+</style>
+<rect x=".5" y=".5" width="419" height="259" rx="14" fill="#0b1220" stroke="#1e2a44"/>
+<g class="r" style="animation-delay:0.00s"><text x="28" y="40" class="d" font-size="18" font-weight="700" fill="#e6edf7">Linguagens</text></g>
+<g class="r" style="animation-delay:0.30s"><text x="28" y="84" class="b" font-size="13" fill="#e6edf7">JavaScript</text><text x="392" y="84" class="m" font-size="12" fill="#8b9bb8" text-anchor="end">83.7%</text></g><rect x="130" y="73" height="14" rx="4" fill="#1e2a44" width="182"/><rect x="130" y="73" height="14" rx="4" fill="#f1e05a" width="0"><animate attributeName="width" from="0" to="182" begin="0.30s" dur=".9s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect>
+<g class="r" style="animation-delay:0.42s"><text x="28" y="114" class="b" font-size="13" fill="#e6edf7">CSS</text><text x="392" y="114" class="m" font-size="12" fill="#8b9bb8" text-anchor="end">10.9%</text></g><rect x="130" y="103" height="14" rx="4" fill="#1e2a44" width="182"/><rect x="130" y="103" height="14" rx="4" fill="#663399" width="0"><animate attributeName="width" from="0" to="24" begin="0.42s" dur=".9s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect>
+<g class="r" style="animation-delay:0.54s"><text x="28" y="144" class="b" font-size="13" fill="#e6edf7">HTML</text><text x="392" y="144" class="m" font-size="12" fill="#8b9bb8" text-anchor="end">5.4%</text></g><rect x="130" y="133" height="14" rx="4" fill="#1e2a44" width="182"/><rect x="130" y="133" height="14" rx="4" fill="#e34c26" width="0"><animate attributeName="width" from="0" to="12" begin="0.54s" dur=".9s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect>
+</svg>

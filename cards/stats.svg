@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="140" viewBox="0 0 860 140">
+<style>
+  .d{font-family:'Display','Segoe UI',system-ui,sans-serif}
+  .b{font-family:'Body','Segoe UI',system-ui,sans-serif}
+  .m{font-family:'JetBrains Mono',Consolas,monospace}
+      @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+      @keyframes blink{50%{opacity:0}}
+      .r{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+      .cur{animation:blink 1s steps(1) infinite}
+      @media (prefers-reduced-motion:reduce){.r{animation:none;opacity:1}.cur{animation:none}}
+</style>
+<rect x=".5" y=".5" width="859" height="139" rx="14" fill="#0b1220" stroke="#1e2a44"/>
+<g class="r" style="animation-delay:0.20s"><rect x="48" y="24" width="179" height="92" rx="10" fill="#111a2e" stroke="#1e2a44"/><text x="66" y="98" class="b" font-size="13" fill="#8b9bb8">contribuições em 1 ano</text></g>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">11<set attributeName="visibility" to="visible" begin="0.500s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">20<set attributeName="visibility" to="visible" begin="0.567s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">29<set attributeName="visibility" to="visible" begin="0.633s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">36<set attributeName="visibility" to="visible" begin="0.700s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">42<set attributeName="visibility" to="visible" begin="0.767s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">48<set attributeName="visibility" to="visible" begin="0.833s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">52<set attributeName="visibility" to="visible" begin="0.900s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">56<set attributeName="visibility" to="visible" begin="0.967s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">60<set attributeName="visibility" to="visible" begin="1.033s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">62<set attributeName="visibility" to="visible" begin="1.100s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">64<set attributeName="visibility" to="visible" begin="1.167s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">65<set attributeName="visibility" to="visible" begin="1.233s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">67<set attributeName="visibility" to="visible" begin="1.300s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">67<set attributeName="visibility" to="visible" begin="1.367s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">68<set attributeName="visibility" to="visible" begin="1.433s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">68<set attributeName="visibility" to="visible" begin="1.500s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">68<set attributeName="visibility" to="visible" begin="1.567s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">68<set attributeName="visibility" to="visible" begin="1.633s" fill="freeze"/></text>
+<g class="r" style="animation-delay:0.38s"><rect x="243" y="24" width="179" height="92" rx="10" fill="#111a2e" stroke="#1e2a44"/><text x="261" y="98" class="b" font-size="13" fill="#8b9bb8">repositórios públicos</text></g>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.680s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="0.747s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="0.813s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">2<set attributeName="visibility" to="visible" begin="0.880s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">2<set attributeName="visibility" to="visible" begin="0.947s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">2<set attributeName="visibility" to="visible" begin="1.013s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">2<set attributeName="visibility" to="visible" begin="1.080s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">2<set attributeName="visibility" to="visible" begin="1.147s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.213s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.280s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.347s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.413s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.480s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.547s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.613s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.680s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.747s" dur="0.067s"/></text>
+<text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">3<set attributeName="visibility" to="visible" begin="1.813s" fill="freeze"/></text>
+<g class="r" style="animation-delay:0.56s"><rect x="438" y="24" width="179" height="92" rx="10" fill="#111a2e" stroke="#1e2a44"/><text x="456" y="98" class="b" font-size="13" fill="#8b9bb8">dias seguidos</text></g>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.860s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.927s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="0.993s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.060s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.127s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.193s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.260s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.327s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.393s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.460s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.527s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.593s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.660s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.727s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.793s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.860s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.927s" dur="0.067s"/></text>
+<text x="456" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="1.993s" fill="freeze"/></text>
+<g class="r" style="animation-delay:0.74s"><rect x="633" y="24" width="179" height="92" rx="10" fill="#111a2e" stroke="#1e2a44"/><text x="651" y="98" class="b" font-size="13" fill="#8b9bb8">estrelas</text></g>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.040s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.107s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.173s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.240s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.307s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.373s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.440s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.507s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.573s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.640s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.707s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.773s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.840s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.907s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="1.973s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="2.040s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="2.107s" dur="0.067s"/></text>
+<text x="651" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">0<set attributeName="visibility" to="visible" begin="2.173s" fill="freeze"/></text>
+</svg>

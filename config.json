@@ -1,0 +1,12 @@
+{
+  "github_user": "porcherm",
+  "name": "Arthur Porcher",
+  "role": "Desenvolvedor Full Stack",
+  "tagline": "C# · Python · SQL · React · Docker · Kafka",
+  "location": "Cachoeirinha, RS",
+  "links": {
+    "projetos": "https://github.com/porcherm?tab=repositories",
+    "linkedin": "https://www.linkedin.com/in/SEU-USUARIO",
+    "contato": "mailto:byarthurp@gmail.com"
+  }
+}
