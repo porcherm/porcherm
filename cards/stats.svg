@@ -11,24 +11,24 @@
 </style>
 <rect x=".5" y=".5" width="859" height="139" rx="14" fill="#0b1220" stroke="#1e2a44"/>
 <g class="r" style="animation-delay:0.20s"><rect x="48" y="24" width="179" height="92" rx="10" fill="#111a2e" stroke="#1e2a44"/><text x="66" y="98" class="b" font-size="13" fill="#8b9bb8">contribuições em 1 ano</text></g>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">20<set attributeName="visibility" to="visible" begin="0.500s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">38<set attributeName="visibility" to="visible" begin="0.567s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">53<set attributeName="visibility" to="visible" begin="0.633s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">67<set attributeName="visibility" to="visible" begin="0.700s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">79<set attributeName="visibility" to="visible" begin="0.767s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">89<set attributeName="visibility" to="visible" begin="0.833s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">97<set attributeName="visibility" to="visible" begin="0.900s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">104<set attributeName="visibility" to="visible" begin="0.967s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">110<set attributeName="visibility" to="visible" begin="1.033s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">115<set attributeName="visibility" to="visible" begin="1.100s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">119<set attributeName="visibility" to="visible" begin="1.167s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">121<set attributeName="visibility" to="visible" begin="1.233s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">123<set attributeName="visibility" to="visible" begin="1.300s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">125<set attributeName="visibility" to="visible" begin="1.367s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">125<set attributeName="visibility" to="visible" begin="1.433s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">126<set attributeName="visibility" to="visible" begin="1.500s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">126<set attributeName="visibility" to="visible" begin="1.567s" dur="0.067s"/></text>
-<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">126<set attributeName="visibility" to="visible" begin="1.633s" fill="freeze"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">21<set attributeName="visibility" to="visible" begin="0.500s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">39<set attributeName="visibility" to="visible" begin="0.567s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">55<set attributeName="visibility" to="visible" begin="0.633s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">69<set attributeName="visibility" to="visible" begin="0.700s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">82<set attributeName="visibility" to="visible" begin="0.767s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">92<set attributeName="visibility" to="visible" begin="0.833s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">101<set attributeName="visibility" to="visible" begin="0.900s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">109<set attributeName="visibility" to="visible" begin="0.967s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">115<set attributeName="visibility" to="visible" begin="1.033s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">119<set attributeName="visibility" to="visible" begin="1.100s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">123<set attributeName="visibility" to="visible" begin="1.167s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">126<set attributeName="visibility" to="visible" begin="1.233s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">128<set attributeName="visibility" to="visible" begin="1.300s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">130<set attributeName="visibility" to="visible" begin="1.367s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">130<set attributeName="visibility" to="visible" begin="1.433s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">131<set attributeName="visibility" to="visible" begin="1.500s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">131<set attributeName="visibility" to="visible" begin="1.567s" dur="0.067s"/></text>
+<text x="66" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">131<set attributeName="visibility" to="visible" begin="1.633s" fill="freeze"/></text>
 <g class="r" style="animation-delay:0.38s"><rect x="243" y="24" width="179" height="92" rx="10" fill="#111a2e" stroke="#1e2a44"/><text x="261" y="98" class="b" font-size="13" fill="#8b9bb8">repositórios públicos</text></g>
 <text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="0.680s" dur="0.067s"/></text>
 <text x="261" y="72" class="d" font-size="34" fill="#e6edf7" text-anchor="start" font-weight="700" visibility="hidden">1<set attributeName="visibility" to="visible" begin="0.747s" dur="0.067s"/></text>
