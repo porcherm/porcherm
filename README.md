@@ -30,6 +30,6 @@ Olá, me chamo Arthur Lemmermeier Porcher, tenho 18 anos e sou natural do Rio Gr
 
 <p align="center">
   <a href="https://github.com/porcherm?tab=repositories"><img src="cards/link-projetos.svg" width="32.5%" alt="Projetos"/></a>
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="cards/link-linkedin.svg" width="32.5%" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/arthur-lemmermeier-porcher-8692112b8/"><img src="cards/link-linkedin.svg" width="32.5%" alt="LinkedIn"/></a>
   <a href="mailto:byarthurp@gmail.com"><img src="cards/link-contato.svg" width="32.5%" alt="E-mail"/></a>
 </p>
