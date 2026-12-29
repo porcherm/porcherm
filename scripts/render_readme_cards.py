@@ -255,8 +255,8 @@ def main():
         "languages.svg": languages_card(d),
         "activity.svg": activity_card(d),
         "link-projetos.svg": link_card("Projetos", "repositórios no GitHub", "&lt;/&gt;", 0),
-        "link-linkedin.svg": link_card("LinkedIn", "experiência e contato", "in", 1),
-        "link-contato.svg": link_card("E-mail", "manda uma mensagem", "@", 2),
+        "link-linkedin.svg": link_card("https://www.linkedin.com/in/arthur-lemmermeier-porcher-8692112b8/", "experiência e contato", "in", 1),
+        "link-contato.svg": link_card("E-mail", "manda uma mensagem", "byarthurp@gmail.com", 2),
     }
     for name, content in files.items():
         (OUT / name).write_text(content, encoding="utf-8")
